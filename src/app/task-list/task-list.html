@@ -1,0 +1,8 @@
+<ul class="list-group">
+	<li *ngFor="let task of tasks" class="list-group-item d-flex align-items-center">
+		<input type="checkbox" class="form-check-input me-2" [checked]="task.completed" (change)="toggleCompleted(task)" title="Mark as completed" />
+		<span [ngClass]="{ 'text-decoration-line-through text-muted': task.completed }">
+			{{ task.title }}
+		</span>
+	</li>
+</ul>
